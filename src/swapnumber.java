@@ -7,5 +7,3 @@ public class swapnumber {
         b = temp;
 
         System.out.println("After swapping: a = " + a + ", b = " + b);
-    }
-}
